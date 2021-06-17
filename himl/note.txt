@@ -1,0 +1,5 @@
+reference link:
+https://fastapi.tiangolo.com/tutorial/request-files/
+https://fastapi.tiangolo.com/tutorial/first-steps/
+https://spacy.io/usage/saving-loading
+https://spacy.io/
